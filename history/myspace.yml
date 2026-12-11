@@ -1,7 +1,7 @@
 url: myspace.com
 status: down
-code: 500
-responseTime: 262
-lastUpdated: 2026-12-11T01:36:26.285Z
+code: 503
+responseTime: 24
+lastUpdated: 2026-12-11T12:41:43.504Z
 startTime: 2021-05-13T12:12:14.000Z
 generator: Upptime <https://github.com/upptime/upptime>
